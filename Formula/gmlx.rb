@@ -4,8 +4,8 @@ class Gmlx < Formula
 
   desc "Run, serve and fine-tune GGUF models natively on MLX"
   homepage "https://asher.github.io/gmlx/"
-  url "https://files.pythonhosted.org/packages/23/d7/c32a0b74aff9c59b222e93cb9aec3cf2d7defab0956e3a55ada3d77bf792/gmlx-0.5.9.tar.gz"
-  sha256 "fe77ffd7b87f9e51e1e8eb7ae72a67f2396a3928147c2a6d1cba39e26b2eee0d"
+  url "https://files.pythonhosted.org/packages/0d/39/21f2bf6df6a13f988da98caf70a1dbebec85f783f2cb2a84aed93ec952a1/gmlx-0.5.10.tar.gz"
+  sha256 "aa58cc574f558283b9cd72a55c06906064ba999457e8e0806fb693aff7c2cf50"
   license all_of: ["Apache-2.0", "MIT"]
 
   depends_on arch: :arm64
@@ -94,8 +94,8 @@ class Gmlx < Formula
   end
 
   resource "cryptography" do
-    url "https://files.pythonhosted.org/packages/e5/56/d194340cc4a57535e82e1bee9e89667ac4b7c13b5d3f59686deae3094dd5/cryptography-50.0.2-cp311-abi3-macosx_11_0_arm64.whl"
-    sha256 "fa8f5efb344d6908a1ce62f4a24e2e5780f825d6f53f5f50ec5ffacac72936cb"
+    url "https://files.pythonhosted.org/packages/49/7f/8e4e67c45d820ac683a7c99e0542f2f2a30cc7431f1233bda41669edbd29/cryptography-51.0.1-cp311-abi3-macosx_11_0_arm64.whl"
+    sha256 "bd30acaa76c9f3a0037cb2a9250558bf207b98b9fc97dc1322654986f8a789c2"
   end
 
   resource "csvw" do
@@ -159,8 +159,8 @@ class Gmlx < Formula
   end
 
   resource "httpcore2" do
-    url "https://files.pythonhosted.org/packages/ec/0b/617a09b1d9c80717d1ab0c48184504504fa39ec784ee070b0f4aa2107f0a/httpcore2-2.17.0-py3-none-any.whl"
-    sha256 "72e3674317e5d6bdfc4ca5ea52e4b05302b0b185f95eecfb7dd9399230c51a6f"
+    url "https://files.pythonhosted.org/packages/66/7c/20362d5cb203f5be2b182128967b5fb77dbeb159a5bcda4402468c9b24b0/httpcore2-2.18.0-py3-none-any.whl"
+    sha256 "6e41b9eb2ab5ec4a295cdb5aafe829bc927870fea18c08b68a59e38401727486"
   end
 
   resource "httpx" do
@@ -174,8 +174,8 @@ class Gmlx < Formula
   end
 
   resource "httpx2" do
-    url "https://files.pythonhosted.org/packages/a6/3c/6112b7c372a84a332db85f208ba31fccf9287d6ca67d6107c454e00ba4f3/httpx2-2.17.0-py3-none-any.whl"
-    sha256 "4345a932391496a082b65929f72260dbc9ce5cd2d21bcb28d00f0569935a6eb1"
+    url "https://files.pythonhosted.org/packages/a8/a5/fe74fb4529649e553510ab82feb8108e2994935b52ff7e6afe7188d895ed/httpx2-2.18.0-py3-none-any.whl"
+    sha256 "38208e71fc37da11d103abdcfa47811d3c18eb0f4d1bcab87c7734fc8857e9bf"
   end
 
   resource "huggingface-hub" do
@@ -184,8 +184,8 @@ class Gmlx < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl"
-    sha256 "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+    url "https://files.pythonhosted.org/packages/1a/b2/3b613e8a32f9de30d202ae40031f4946248eb716797a3ecb4fc9d9610ef5/idna-3.21-py3-none-any.whl"
+    sha256 "387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7"
   end
 
   resource "isodate" do
@@ -364,8 +364,8 @@ class Gmlx < Formula
   end
 
   resource "pydantic-settings" do
-    url "https://files.pythonhosted.org/packages/4c/26/3e68379ca313b6aa58e11fbd8b28d5c6f1b9f4428d70222ba021a76797ec/pydantic_settings-2.16.3-py3-none-any.whl"
-    sha256 "d1db16a2d34006323a1b42c0640898da58adfbad7ec30baaa9e2b18aafc08999"
+    url "https://files.pythonhosted.org/packages/d3/35/b4540541f66c9bd9508e44e1147af2032a43bed1f279a696c22dfa4e0e4e/pydantic_settings-2.16.4-py3-none-any.whl"
+    sha256 "4847e7bee4579e8cc3c74beb22e462807270811e6aaadb4d07271a481e9daa75"
   end
 
   resource "pygments" do
@@ -439,8 +439,8 @@ class Gmlx < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/70/ea/86fa0489c6eaf99d4b02654a434cf3942c7fd85038c7e315f2e7c073bee0/regex-2026.11.30-cp313-cp313-macosx_11_0_arm64.whl"
-    sha256 "08e1070421c3d43eb73b8d54d3852e9adaf89a016aaf2ab8ba8618a98be38406"
+    url "https://files.pythonhosted.org/packages/c2/64/06ca34db98af5269a2048910599eab626b544a221ebc3ebd76c66c0e9d3b/regex-2026.12.2-cp313-cp313-macosx_11_0_arm64.whl"
+    sha256 "56a7b1741e9f018353db06828f7b4df1cb4c99532611767687aa107ee99a51ea"
   end
 
   resource "requests" do
@@ -514,8 +514,8 @@ class Gmlx < Formula
   end
 
   resource "smart-open" do
-    url "https://files.pythonhosted.org/packages/1c/c0/dbf2a0666e7a0403f2254af59970b6621c127e7ad0db62428a262138564b/smart_open-10.0.1-py3-none-any.whl"
-    sha256 "5ef2d1b2326dd798eb5d95d5746efeec6f57f52d883caf9edd7edea0c8a0279b"
+    url "https://files.pythonhosted.org/packages/15/6a/af930729c1fc3df96e1b6fdfe4f7352e043eb7fea41ca7593053c3d82234/smart_open-10.0.2-py3-none-any.whl"
+    sha256 "8df1ed50187a56fe4c85ec419d8eb46b8e7a18189f55a40d3514a74c8cd72510"
   end
 
   resource "sounddevice" do
@@ -639,8 +639,8 @@ class Gmlx < Formula
   end
 
   resource "wcwidth" do
-    url "https://files.pythonhosted.org/packages/34/65/12f5f1afd3bb6a2ac4b56ee71b43ac18d384f348daf2e20ede7b335a5a19/wcwidth-0.9.5-cp310-abi3-macosx_11_0_arm64.whl"
-    sha256 "a7e0ccc62c7171a8f6b47f7127559e8d9fbfa36d36dfffefb409655dd669717d"
+    url "https://files.pythonhosted.org/packages/68/30/899d780b74db3c81ab3ccf0d9b33e9c0ece66d44ef339d57522a27e73d97/wcwidth-0.9.6-cp310-abi3-macosx_11_0_arm64.whl"
+    sha256 "588d1eca0332b5032ac36d659a429f6a0ed37e30a9160101d08352568d9f7349"
   end
 
   resource "weasel" do
