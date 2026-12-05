@@ -4,8 +4,8 @@ class Gmlx < Formula
 
   desc "Run, serve and fine-tune GGUF models natively on MLX"
   homepage "https://asher.github.io/gmlx/"
-  url "https://files.pythonhosted.org/packages/0d/39/21f2bf6df6a13f988da98caf70a1dbebec85f783f2cb2a84aed93ec952a1/gmlx-0.5.10.tar.gz"
-  sha256 "aa58cc574f558283b9cd72a55c06906064ba999457e8e0806fb693aff7c2cf50"
+  url "https://files.pythonhosted.org/packages/3a/83/4b94427d55036dd51583e24d0213847df0db551496ad92a3d1d40e375a59/gmlx-0.5.11.tar.gz"
+  sha256 "8b7e0e39f149cb9f7133c74e25212d4e4619145ebf0419f61da50ba59cac12fe"
   license all_of: ["Apache-2.0", "MIT"]
 
   depends_on arch: :arm64
@@ -129,8 +129,8 @@ class Gmlx < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/d7/4f/6429bb372197194e65bb33885cd112c7008c2b9cf7496285874aa274e506/filelock-4.3.2-py3-none-any.whl"
-    sha256 "02a8801bc6b2a80921bf3d7895c63084d53bae2a3c86783adce5ae2b89a1825b"
+    url "https://files.pythonhosted.org/packages/89/27/26e0ff3ad56081f0b33527ca308ff7ca75bbb6783013f63ba4f1f6cfa894/filelock-4.3.3-py3-none-any.whl"
+    sha256 "a03c1dac54ffe24bd0e8478b37aa19d8f89186a9ccc90e2acac88ad809deb3b3"
   end
 
   resource "fsspec" do
@@ -179,8 +179,8 @@ class Gmlx < Formula
   end
 
   resource "huggingface-hub" do
-    url "https://files.pythonhosted.org/packages/2f/fa/918231dbefebfee731685a29f7677c7105bf59901532c416aa333a91959f/huggingface_hub-2.5.0-py3-none-any.whl"
-    sha256 "f8565260f2031f5a62301d01d8d80bf6f889390f3c3f1b1cfe6d7e10b5a02db8"
+    url "https://files.pythonhosted.org/packages/c1/ef/3987f7d9ac4af5b5c2b357af7b3a8c3fb5e54a06f41969faf2270737c992/huggingface_hub-2.6.0-py3-none-any.whl"
+    sha256 "d3b9bd106a477dc45cff89c2dff8877ea5bb6938c0b8427dba02a8a7f6fcbe79"
   end
 
   resource "idna" do
@@ -514,8 +514,8 @@ class Gmlx < Formula
   end
 
   resource "smart-open" do
-    url "https://files.pythonhosted.org/packages/15/6a/af930729c1fc3df96e1b6fdfe4f7352e043eb7fea41ca7593053c3d82234/smart_open-10.0.2-py3-none-any.whl"
-    sha256 "8df1ed50187a56fe4c85ec419d8eb46b8e7a18189f55a40d3514a74c8cd72510"
+    url "https://files.pythonhosted.org/packages/be/d6/dfa473dcabb569ca2841f9abe95e2f3b03eda21bf94f36534320a1846edb/smart_open-10.0.3-py3-none-any.whl"
+    sha256 "675c34412305b63eb8baa4d85e92f4bf939b7393b68fe1bdcabf8977cecc07ab"
   end
 
   resource "sounddevice" do
