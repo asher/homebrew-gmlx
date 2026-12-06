@@ -4,8 +4,8 @@ class Gmlx < Formula
 
   desc "Run, serve and fine-tune GGUF models natively on MLX"
   homepage "https://asher.github.io/gmlx/"
-  url "https://files.pythonhosted.org/packages/3a/83/4b94427d55036dd51583e24d0213847df0db551496ad92a3d1d40e375a59/gmlx-0.5.11.tar.gz"
-  sha256 "8b7e0e39f149cb9f7133c74e25212d4e4619145ebf0419f61da50ba59cac12fe"
+  url "https://files.pythonhosted.org/packages/3f/27/ec9bd220a0424430194b2af28caa8fd4d759ce70cd928002d38d92aad082/gmlx-0.5.12.tar.gz"
+  sha256 "499fd96e56995393652ad84f12e9668172c1153ae6a9976679322e9a94dddc92"
   license all_of: ["Apache-2.0", "MIT"]
 
   depends_on arch: :arm64
@@ -264,8 +264,8 @@ class Gmlx < Formula
   end
 
   resource "mlx-kquant" do
-    url "https://files.pythonhosted.org/packages/f6/a8/74d167013149c1922ddc1facd93b11e8fbff109d1d3d961b10a17dc27d51/mlx_kquant-0.5.17-cp313-cp313-macosx_26_0_arm64.whl"
-    sha256 "bcbf01b8b88a123e19109b0c52de9a398aecca6496739b403b511f20ec0bcdd5"
+    url "https://files.pythonhosted.org/packages/2a/b2/0591edf312bd00e135ec8e2783eb012681af64523985ebfffa820c2b4faa/mlx_kquant-0.5.19-cp313-cp313-macosx_26_0_arm64.whl"
+    sha256 "b08637410c50b4d9214e041d7cc7c0473c1a8e9be02be4b0c110151816a1cab7"
   end
 
   resource "mlx-metal" do
@@ -334,8 +334,8 @@ class Gmlx < Formula
   end
 
   resource "preshed" do
-    url "https://files.pythonhosted.org/packages/99/a7/4ccaaff49e43d8e3261c6afbb6c586d0cac59536083b7e2529f57a9eba6b/preshed-3.0.15-cp313-cp313-macosx_11_0_arm64.whl"
-    sha256 "d995b8fd08af037561872ba37118e92365e486f2d233caf7761971a3111172a2"
+    url "https://files.pythonhosted.org/packages/53/fc/269bcc9b0c4e840d9cc0f676c2557ee8a2540c2b817fcb29fc5de87ab9c8/preshed-3.0.16-cp313-cp313-macosx_11_0_arm64.whl"
+    sha256 "61d595a1628350a834e09ff7530540cf33b92e6bd01782ad36bca77fd75f458f"
   end
 
   resource "prompt-toolkit" do
@@ -439,8 +439,8 @@ class Gmlx < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/c2/64/06ca34db98af5269a2048910599eab626b544a221ebc3ebd76c66c0e9d3b/regex-2026.12.2-cp313-cp313-macosx_11_0_arm64.whl"
-    sha256 "56a7b1741e9f018353db06828f7b4df1cb4c99532611767687aa107ee99a51ea"
+    url "https://files.pythonhosted.org/packages/05/db/d05fbd9c7f309877c7fcf6db985bf0f6c359a71457fe92eba82fe83c38e9/regex-2026.12.6-cp313-cp313-macosx_11_0_arm64.whl"
+    sha256 "5c0b709b261cc56bad049cd4b977eb0c223d5649bd49ab37b3d669ed1d9176d9"
   end
 
   resource "requests" do
@@ -559,8 +559,8 @@ class Gmlx < Formula
   end
 
   resource "termcolor" do
-    url "https://files.pythonhosted.org/packages/33/d1/8bb87d21e9aeb323cc03034f5eaf2c8f69841e40e4853c2627edf8111ed3/termcolor-3.3.0-py3-none-any.whl"
-    sha256 "cf642efadaf0a8ebbbf4bc7a31cec2f9b5f21a9f726f4ccbb08192c9c26f43a5"
+    url "https://files.pythonhosted.org/packages/af/8c/27924909b4745a90d931978b76d182b9fb3372e5b88dea6f0221e647ab7b/termcolor-3.4.0-py3-none-any.whl"
+    sha256 "eacb73868bc126e423bce347b91a8bbe437851dd2ac6adaf917bfcb087b44d76"
   end
 
   resource "thinc" do
