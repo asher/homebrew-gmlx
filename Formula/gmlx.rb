@@ -4,8 +4,8 @@ class Gmlx < Formula
 
   desc "Run, serve and fine-tune GGUF models natively on Apple Silicon"
   homepage "https://asher.github.io/gmlx/"
-  url "https://files.pythonhosted.org/packages/16/86/bb7f00ea8ea79e2cb62ea361b460df7dc1b71ddae114921d17e1352ff78c/gmlx-0.5.14.tar.gz"
-  sha256 "20378b7d3f736e682e5001314ea2de1e9845fc4db0bf42ea572016908242c5f4"
+  url "https://files.pythonhosted.org/packages/42/be/933cdf1b70a0fa1806d74182136cb8ac4cde9fa9893662bfccaf569b6a02/gmlx-0.6.0.tar.gz"
+  sha256 "399ca6b58b77926660e34f1631eb3e3d68ec2a41b0345ac5c4189d73a3d66575"
   license all_of: ["Apache-2.0", "MIT"]
 
   depends_on arch: :arm64
@@ -159,8 +159,8 @@ class Gmlx < Formula
   end
 
   resource "httpcore2" do
-    url "https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl"
-    sha256 "7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252"
+    url "https://files.pythonhosted.org/packages/83/18/be7c49a7aa79290e42d8458b6d011d6f10f08f5d2f610fe9a35ed973cf60/httpcore2-2.18.2-py3-none-any.whl"
+    sha256 "cd1679a427a9ae15145b8c5489d38f1a2e3eaf800c6172ad5047c4eb0fececf9"
   end
 
   resource "httpx" do
@@ -174,8 +174,8 @@ class Gmlx < Formula
   end
 
   resource "httpx2" do
-    url "https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl"
-    sha256 "72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372"
+    url "https://files.pythonhosted.org/packages/89/cf/47238c5b6763fb4467dd13e2b5a2c17b95bf96838280421a8f9818655c9b/httpx2-2.18.2-py3-none-any.whl"
+    sha256 "fd5a5442460e9ee9ca8c20cb8a804353a6405b53ede0deb63eecc530e357acc9"
   end
 
   resource "huggingface-hub" do
@@ -254,23 +254,23 @@ class Gmlx < Formula
   end
 
   resource "mlx" do
-    url "https://files.pythonhosted.org/packages/8f/39/b8604a19abade2cd0887c43a69e9ff49c11b1f96e865b5e661e81acdf0f0/mlx-0.32.5-cp313-cp313-macosx_26_0_arm64.whl"
-    sha256 "3796189c8f94b1bc4380ded80ea4edafb595ee76d54ee72710037fa0888c83ca"
+    url "https://files.pythonhosted.org/packages/d8/4c/0372d5252988a86aa5d24031e3bca49a3e1d6e06044905528dc822162790/mlx-0.33.0-cp313-cp313-macosx_26_0_arm64.whl"
+    sha256 "d27ded162714cfd4af4a38b07814fc6924846cde823f60efe8dd9e92a17a1b57"
   end
 
   resource "mlx-audio" do
-    url "https://files.pythonhosted.org/packages/62/5d/f07c5e5a0206e8d24609fe3449e3e0970c8b48ac1bfd8b600a58277370dc/mlx_audio-0.6.12-py3-none-any.whl"
-    sha256 "9de18c5223cd2ee0aa37c57f7e4cbee0bb856fe0f259ce66fc04a55e406ca310"
+    url "https://files.pythonhosted.org/packages/cd/f2/d154227164fc9c14275a65fe7e1d0372aed239ca4303383ceeec75699c5c/mlx_audio-0.6.13-py3-none-any.whl"
+    sha256 "2d559691548c70a1460f9308ba44cf8c4d2d3c7bf6fbfca81d32b774f6915a12"
   end
 
   resource "mlx-kquant" do
-    url "https://files.pythonhosted.org/packages/cc/eb/8002d2f47100dc077bd0ef40b6686f9ec4c8701e83963f5b77a88cbe1b77/mlx_kquant-0.6.2-cp313-cp313-macosx_26_0_arm64.whl"
-    sha256 "c75aa468f0fc229cba37055434698adf7d32671f6f239fc8a2a20fe0655546d6"
+    url "https://files.pythonhosted.org/packages/b1/93/9df4f179118fe6a15b4fa2236e93e7f11e94b67eef5164ddf15b07adf25b/mlx_kquant-0.7.2-cp313-cp313-macosx_26_0_arm64.whl"
+    sha256 "3c95fa7333604315db77db9df18faa64399de6c4931b2c7b9fa9878441e95bef"
   end
 
   resource "mlx-metal" do
-    url "https://files.pythonhosted.org/packages/e7/a3/d8420d6f61fb704fd14be453eb1993baa01310155783c128739db3d7acd7/mlx_metal-0.32.5-py3-none-macosx_26_0_arm64.whl"
-    sha256 "b63657c86bcdce634536717b2415464da7b944ef09134cb96e90b3dc8ad043eb"
+    url "https://files.pythonhosted.org/packages/ca/61/cf1053951a27d0026b634f4ad46b860ff082404c44836e24a6af7ea80d0e/mlx_metal-0.33.0-py3-none-macosx_26_0_arm64.whl"
+    sha256 "a9d7fdb8586e99280ab25e3d9b978a00951f8147e8f23e2cec54c85bbd299fb7"
   end
 
   resource "mlx-whisper" do
@@ -369,8 +369,8 @@ class Gmlx < Formula
   end
 
   resource "pygments" do
-    url "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl"
-    sha256 "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+    url "https://files.pythonhosted.org/packages/1e/69/7571ad1e4f4bc84a53d917d18e4cf0b75c2c71b2ee5baeb44637a91c47f6/pygments-2.21.1-py3-none-any.whl"
+    sha256 "25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6"
   end
 
   resource "pyjwt" do
@@ -439,8 +439,8 @@ class Gmlx < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/bc/f9/f535dddfb2b57a6cc7ec83b702e14256d8f7b2609a0e47d094a057ac1e34/regex-2026.12.19-cp313-cp313-macosx_11_0_arm64.whl"
-    sha256 "46967511ce88502a10748162b8802afe8a2910ebf0b013079a173e71c3c5c4f8"
+    url "https://files.pythonhosted.org/packages/61/61/f80e372a28e50c6e7402719bbbe584bb675f4f39dc46fb5f9300ed992647/regex-2026.12.25-cp313-cp313-macosx_11_0_arm64.whl"
+    sha256 "d672475c900f0bb7a696b02bfbb6bdf18912fa05cebce725c71d44f1307b6d84"
   end
 
   resource "requests" do
@@ -459,8 +459,8 @@ class Gmlx < Formula
   end
 
   resource "rpds-py" do
-    url "https://files.pythonhosted.org/packages/57/71/a097d6552f837500fc36e6b23d09cfb9890c3cc47531f9ca64e149799615/rpds_py-2026.9.1-cp313-cp313-macosx_11_0_arm64.whl"
-    sha256 "eba5d173f7d5708b22a93815017a4611873ed54db9f268077c0dd1ed99cfc858"
+    url "https://files.pythonhosted.org/packages/a7/db/11931315c30431b1371761808358e77620365b7906f3cd804ce7586ee596/rpds_py-2026.12.2-cp313-cp313-macosx_11_0_arm64.whl"
+    sha256 "e3ed3e61f29b8f22d91e800cf27b775dfe6069462a86bb5a4121c8ff0a6ee751"
   end
 
   resource "ruamel-yaml" do
@@ -514,8 +514,8 @@ class Gmlx < Formula
   end
 
   resource "smart-open" do
-    url "https://files.pythonhosted.org/packages/db/46/861d4fecc3ca3edde13a9aa91ce35ac0339cc3dd5c9b1c6ad567599fa93b/smart_open-10.0.5-py3-none-any.whl"
-    sha256 "50b74ad007def98e23bc6b3a7d622b042ed7f02f6475aef300fb9b605ea7aaf3"
+    url "https://files.pythonhosted.org/packages/2c/ea/9c3561ff3562e6d912ebf9af3ccd29ba7ea1e6235a3ba3399263532b72b6/smart_open-10.0.6-py3-none-any.whl"
+    sha256 "e8b3ec55711f11d7ddcaf551a82ad8cdd0a34180920e0e0b3fad7c4b16f92138"
   end
 
   resource "sounddevice" do
@@ -544,8 +544,8 @@ class Gmlx < Formula
   end
 
   resource "sse-starlette" do
-    url "https://files.pythonhosted.org/packages/35/a0/be6debe162562af0b4cfbe5eaf75b153bd506d10bb7027ee5f559718b5aa/sse_starlette-4.0.1-py3-none-any.whl"
-    sha256 "6541e721b83e15231fff916d9880249e60a857076ef4366e0006b379584074c5"
+    url "https://files.pythonhosted.org/packages/ef/a7/23048865d42f11e6123915fa829dfe96c15aac737e930827161bf61a9561/sse_starlette-4.0.2-py3-none-any.whl"
+    sha256 "e35ab25d2e5331e7e3bdb86dff5b962561445e599f0e3877bc63721dd5d8b0d3"
   end
 
   resource "starlette" do
